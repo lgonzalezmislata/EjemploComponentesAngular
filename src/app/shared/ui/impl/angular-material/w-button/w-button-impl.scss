@@ -1,2 +1,20 @@
 @use '@angular/material' as mat;
 
+.funcion {
+  &--normal {
+    @include mat.theme((
+      color: mat.$azure-palette,
+    ));
+  }
+  &--alternativa {
+    @include mat.theme((
+      color: mat.$orange-palette,
+    ));
+  }
+
+  &--peligrosa {
+    @include mat.theme((
+      color: mat.$red-palette,
+    ));
+  }
+}
