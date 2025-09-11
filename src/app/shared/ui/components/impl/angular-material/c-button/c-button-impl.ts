@@ -1,7 +1,7 @@
 import { Component  } from '@angular/core';
 import {CommonModule} from '@angular/common';
 
-import {CButton} from '../../c-button';
+import {CButton} from '../../../c-button';
 
 import {MatButtonModule,MatButtonAppearance} from '@angular/material/button';
 
