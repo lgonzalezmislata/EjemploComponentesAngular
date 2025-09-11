@@ -1,12 +1,12 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import {CButton}            from './shared/ui/components/c-button/c-button';
+import {CButtonImpl}            from './shared/ui/components/impl/c-button/c-button-impl';
 
 
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, CButton],
+  imports: [RouterOutlet, CButtonImpl],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

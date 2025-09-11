@@ -1,19 +1,21 @@
 import { Component, Input  } from '@angular/core';
-import {MatButtonModule} from '@angular/material/button';
-import {MatButtonAppearance} from '@angular/material/button';
 import {CommonModule} from '@angular/common';
+
+import {CButton, CButtonFuncion, CButtonImportancia} from '../../c-button';
+
+import {MatButtonModule,MatButtonAppearance} from '@angular/material/button';
+
+
 
 @Component({
   selector: 'c-button',
   imports: [MatButtonModule, CommonModule],
-  templateUrl: './c-button.html',
-  styleUrl: './c-button.scss'
+  templateUrl: './c-button-impl.html',
+  styleUrl: './c-button-impl.scss'
 })
-export class CButton {
-  @Input() importancia: CButtonImportancia="primaria";
-  @Input() funcion: CButtonFuncion="";
-  @Input() href?: string;           // Si se proporciona, renderiza <a>
-  @Input() onClick?: () => void;    // Si se proporciona, renderiza <button>
+export class CButtonImpl extends CButton  {
+
+
 
   get matButtonAppearance(): "" | MatButtonAppearance {
     switch (this.importancia) {
@@ -24,7 +26,7 @@ export class CButton {
       case 'terciaria':
         return "";
       default:
-        return "";
+        throw Error('Importancia no válida' + this.importancia);
     }
   }
 
@@ -37,12 +39,9 @@ export class CButton {
       case 'peligrosa':
         return "funcion--peligrosa";
       default:
-        return "funcion--normal";
+        throw Error('Función no válida' + this.funcion);
     }
   }
 }
-
-export type CButtonImportancia = 'primaria' | 'secundaria' | 'terciaria' | "";
-export type CButtonFuncion = 'normal' | 'alternativa' | 'peligrosa' | "";
 
 
