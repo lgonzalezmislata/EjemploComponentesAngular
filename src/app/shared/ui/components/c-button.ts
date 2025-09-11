@@ -6,7 +6,7 @@ export class CButton {
   @Input() importancia: CButtonImportancia = "primaria";
   @Input() funcion: CButtonFuncion = "normal";
   @Input() href?: string;
-  @Input() accion?: () => void;
+  @Input() onClick?: () => void;
 }
 
 export type CButtonImportancia = 'primaria' | 'secundaria' | 'terciaria';

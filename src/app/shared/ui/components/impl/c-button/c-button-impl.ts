@@ -1,7 +1,7 @@
-import { Component, Input  } from '@angular/core';
+import { Component  } from '@angular/core';
 import {CommonModule} from '@angular/common';
 
-import {CButton, CButtonFuncion, CButtonImportancia} from '../../c-button';
+import {CButton} from '../../c-button';
 
 import {MatButtonModule,MatButtonAppearance} from '@angular/material/button';
 
@@ -14,9 +14,6 @@ import {MatButtonModule,MatButtonAppearance} from '@angular/material/button';
   styleUrl: './c-button-impl.scss'
 })
 export class CButtonImpl extends CButton  {
-
-
-
   get matButtonAppearance(): "" | MatButtonAppearance {
     switch (this.importancia) {
       case 'primaria':
