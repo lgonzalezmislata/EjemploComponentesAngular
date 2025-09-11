@@ -1,16 +1,16 @@
 import {Component} from '@angular/core';
 import {CommonModule} from '@angular/common';
 
-import {CButton} from '../../../c-button';
+import {WButton} from '../../../w-button';
 
 
 @Component({
-  selector: 'c-button',
+  selector: 'w-button',
   imports: [CommonModule],
-  templateUrl: './c-button-impl.html',
-  styleUrl: './c-button-impl.scss'
+  templateUrl: './w-button-impl.html',
+  styleUrl: './w-button-impl.scss'
 })
-export class CButtonImpl extends CButton {
+export class WButtonImpl extends WButton {
 
 
   get classButton(): string {

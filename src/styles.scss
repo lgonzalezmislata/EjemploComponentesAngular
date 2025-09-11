@@ -40,24 +40,7 @@ html, body { height: 100%; }
 body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
 
 
-.funcion {
-  &--normal {
-    @include mat.theme((
-      color: mat.$azure-palette,
-    ));
-  }
-  &--alternativa {
-    @include mat.theme((
-      color: mat.$orange-palette,
-    ));
-  }
 
-  &--peligrosa {
-    @include mat.theme((
-      color: mat.$red-palette,
-    ));
-  }
-}
 
 
 

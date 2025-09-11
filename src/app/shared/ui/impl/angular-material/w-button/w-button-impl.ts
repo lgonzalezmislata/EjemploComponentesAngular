@@ -1,19 +1,19 @@
 import { Component  } from '@angular/core';
 import {CommonModule} from '@angular/common';
 
-import {CButton} from '../../../c-button';
+import {WButton} from '../../../w-button';
 
 import {MatButtonModule,MatButtonAppearance} from '@angular/material/button';
 
 
 
 @Component({
-  selector: 'c-button',
+  selector: 'w-button',
   imports: [MatButtonModule, CommonModule],
-  templateUrl: './c-button-impl.html',
-  styleUrl: './c-button-impl.scss'
+  templateUrl: './w-button-impl.html',
+  styleUrl: './w-button-impl.scss'
 })
-export class CButtonImpl extends CButton  {
+export class WButtonImpl extends WButton  {
   get matButtonAppearance(): "" | MatButtonAppearance {
     switch (this.importancia) {
       case 'primaria':

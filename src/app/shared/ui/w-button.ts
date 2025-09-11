@@ -2,7 +2,7 @@ import {Directive, Input} from '@angular/core';
 
 
 @Directive()
-export class CButton {
+export class WButton {
   @Input() importancia: CButtonImportancia = "primaria";
   @Input() funcion: CButtonFuncion = "normal";
   @Input() href?: string;
