@@ -1,10 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import UIFactory from './shared/ui/UIFactory';
+import UIComponents from './shared/ui/UIComponents';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, ...UIFactory.getUI()],
+  imports: [RouterOutlet, ...UIComponents.getAll()],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

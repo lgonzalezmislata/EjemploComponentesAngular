@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+
 import {WDivider} from '../../../w-divider';
 
 import {MatDividerModule} from '@angular/material/divider';
