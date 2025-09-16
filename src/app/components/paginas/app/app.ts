@@ -1,7 +1,7 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import UIComponents from './shared/ui/UIComponents';
-import { Boton } from './shared/ui/boton/boton';
+import UIComponents from '../../ui/UIComponents';
+import { Boton } from '../../ui/boton/boton';
 
 @Component({
   selector: 'app-root',
