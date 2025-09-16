@@ -1,10 +1,11 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import UIComponents from './shared/ui/UIComponents';
+import { Boton } from './shared/ui/boton/boton';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, ...UIComponents.getAll()],
+  imports: [RouterOutlet, ...UIComponents.getAll(),Boton],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

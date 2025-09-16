@@ -40,6 +40,19 @@ html, body { height: 100%; }
 body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
 
 
+.mi-prueba {
+  @include mat.theme((
+    color: (
+      primary: mat.$azure-palette,
+      accent: mat.$red-palette,
+      tertiary: mat.$red-palette
+    ),
+    typography: Roboto,
+    density: 0,
+  ));
+}
+
+
 
 
 

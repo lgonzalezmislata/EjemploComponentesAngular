@@ -45,6 +45,9 @@
 <br>
 <br>
 <br>
+<boton [funcion]="'peligrosa'" (onClick)="alerta()"  >Alert</boton>
+<boton [funcion]="'peligrosa'"  href="https://www.google.es" >navegar</boton>
+
 <br>
 <br>
 
@@ -67,5 +70,14 @@
   <w-button href="https://www.google.es" >Más información</w-button>
   <w-button href="https://www.google.es" >Más información</w-button>
 </l-columns>
+
+<l-landing-page>
+  <l-landing-page-cabecera>CABECERA</l-landing-page-cabecera>
+  <l-landing-page-lateral-izquierdo>IZQUIERDA</l-landing-page-lateral-izquierdo>
+  <l-landing-page-cuerpo>CUERPO</l-landing-page-cuerpo>
+  <l-landing-page-lateral-derecho>DERECHA</l-landing-page-lateral-derecho>
+  <l-landing-page-pie>PIE</l-landing-page-pie>
+</l-landing-page>
+
 
 <router-outlet />
