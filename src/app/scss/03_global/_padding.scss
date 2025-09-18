@@ -1,0 +1,41 @@
+@use "sass:list";
+@use "../01_utilidades/index" as utilidades;
+
+@for $i from 1 through list.length(utilidades.$paddings) {
+  $padding: list.nth(utilidades.$paddings, $i);
+  .g--padding-#{$i} {
+    margin: $padding !important;
+  }
+}
+
+@for $i from 1 through list.length(utilidades.$paddings) {
+  $padding: list.nth(utilidades.$paddings, $i);
+  .g--padding-horizontal-#{$i} {
+    margin-left: $padding !important;
+    margin-right: $padding !important;
+  }
+  .g--padding-vertical-#{$i} {
+    margin-top: $padding !important;
+    margin-bottom: $padding !important;
+  }
+}
+
+@for $i from 1 through list.length(utilidades.$paddings) {
+  $padding: list.nth(utilidades.$paddings, $i);
+  .g--padding-top--#{$i} {
+    margin-top: $padding !important;
+  }
+
+  .g--padding-bottom-#{$i} {
+    margin-bottom: $padding !important;
+  }
+
+  .g--padding-right-#{$i} {
+    margin-right: $padding !important;
+  }
+
+  .g--padding-left-#{$i} {
+    margin-left: $padding !important;
+  }
+
+}
