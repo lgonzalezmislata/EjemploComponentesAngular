@@ -1,6 +1,13 @@
 @use "sass:list";
 @use "../01_utilidades/index" as utilidades;
 
+:root {
+  @for $i from 1 through list.length(utilidades.$font-sizes) {
+    $font-size: list.nth(utilidades.$font-sizes, $i);
+    --font-size-#{$i}:#{$font-size};
+  }
+}
+
 
 @for $i from 1 through list.length(utilidades.$font-sizes) {
   $font-size: list.nth(utilidades.$font-sizes, $i);
@@ -8,3 +15,5 @@
     font-size: $font-size !important;
   }
 }
+
+

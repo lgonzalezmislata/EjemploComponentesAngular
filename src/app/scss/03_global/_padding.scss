@@ -1,20 +1,30 @@
 @use "sass:list";
 @use "../01_utilidades/index" as utilidades;
 
+
+:root {
+  @for $i from 1 through list.length(utilidades.$paddings) {
+    $padding: list.nth(utilidades.$paddings, $i);
+    --padding-#{$i}:#{$padding};
+  }
+}
+
+
 @for $i from 1 through list.length(utilidades.$paddings) {
   $padding: list.nth(utilidades.$paddings, $i);
-  .g--padding-#{$i} {
+
+  .g--padding-#{$i - 1} {
     margin: $padding !important;
   }
 }
 
 @for $i from 1 through list.length(utilidades.$paddings) {
   $padding: list.nth(utilidades.$paddings, $i);
-  .g--padding-horizontal-#{$i} {
+  .g--padding-horizontal-#{$i - 1} {
     margin-left: $padding !important;
     margin-right: $padding !important;
   }
-  .g--padding-vertical-#{$i} {
+  .g--padding-vertical-#{$i - 1} {
     margin-top: $padding !important;
     margin-bottom: $padding !important;
   }
@@ -22,19 +32,19 @@
 
 @for $i from 1 through list.length(utilidades.$paddings) {
   $padding: list.nth(utilidades.$paddings, $i);
-  .g--padding-top--#{$i} {
+  .g--padding-top--#{$i - 1} {
     margin-top: $padding !important;
   }
 
-  .g--padding-bottom-#{$i} {
+  .g--padding-bottom-#{$i - 1} {
     margin-bottom: $padding !important;
   }
 
-  .g--padding-right-#{$i} {
+  .g--padding-right-#{$i - 1} {
     margin-right: $padding !important;
   }
 
-  .g--padding-left-#{$i} {
+  .g--padding-left-#{$i - 1} {
     margin-left: $padding !important;
   }
 
