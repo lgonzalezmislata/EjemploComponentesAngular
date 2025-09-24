@@ -7,6 +7,8 @@
 @use '@angular/material' as mat;
 @use './app/scss/main.scss' as *;
 
+@use "tailwindcss";
+
 html {
   @include mat.theme((
     color: (
