@@ -1,4 +1,31 @@
 .boton {
+  --boton-background-color:var(--color-principal-5);
+  --boton-border-color:var(--color-principal-5);
+  --boton-color: var(--color-blanco-9);
+  --boton-font-size: var(--font-size-4);
+  --boton-padding: var(--padding-3);
+
+
+  font-family: var(--font-default);
+  font-size: var(--boton-font-size);
+  padding: var(--boton-padding);
+
+  border-radius: var(--border-radius-4);
+  border-width: var(--width-1);
+  border-style: solid;
+
+  display: inline-block;
+  cursor: pointer;
+  text-decoration: none;
+
+
+  border-color: var(--boton-background-color);
+  background-color: var(--boton-background-color);
+  color: var(--boton-color);
+}
+
+
+.boton {
   font-family: sans-serif;
   font-size: 16px;
   padding: 6px;

@@ -3,10 +3,3 @@
 
 
 
-:root {
-  @each $nombre, $tonalidades in utilidades.$colores {
-    @for $i from 1 through list.length($tonalidades) {
-      --color-#{$nombre}-#{$i}: #{list.nth($tonalidades, $i)};
-    }
-  }
-}

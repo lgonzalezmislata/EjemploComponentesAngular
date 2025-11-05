@@ -1,4 +1,4 @@
-import { Component  } from '@angular/core';
+import {Component, Input} from '@angular/core';
 import {CommonModule} from '@angular/common';
 
 import {WButton} from '../../../w-button';
@@ -14,6 +14,8 @@ import {MatButtonModule,MatButtonAppearance} from '@angular/material/button';
   styleUrl: './w-button-impl.scss'
 })
 export class WButtonImpl extends WButton  {
+  @Input() fuente: 'normal' | 'alternativa' | 'peligrosa' | null = null;
+
   get matButtonAppearance(): "" | MatButtonAppearance {
     switch (this.importancia) {
       case 'primaria':
@@ -39,6 +41,20 @@ export class WButtonImpl extends WButton  {
         throw Error('Función no válida' + this.funcion);
     }
   }
+
+  get fuenteFunction(): string {
+    switch (this.fuente) {
+      case 'normal':
+        return "fuente--serif";
+      case 'alternativa':
+        return 'fuente--sans-serif';
+      case 'peligrosa':
+        return "fuente--monospace";
+      default:
+        return "";
+    }
+  }
+
 }
 
 

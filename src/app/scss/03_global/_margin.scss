@@ -5,7 +5,7 @@
 :root {
   @for $i from 1 through list.length(utilidades.$font-sizes) {
     $margin: list.nth(utilidades.$margins, $i);
-    --margin-#{$i}:#{$margin};
+    --margin-#{$i - 1}:#{$margin};
   }
 }
 
@@ -13,7 +13,7 @@
 @for $i from 1 through list.length(utilidades.$margins) {
   $margin: list.nth(utilidades.$margins, $i);
   .g--margin-#{$i - 1} {
-    margin: $margin !important;
+    margin: var(--margin-#{$i - 1});
   }
 }
 
@@ -22,12 +22,12 @@
 @for $i from 1 through list.length(utilidades.$margins) {
   $margin: list.nth(utilidades.$margins, $i);
   .g--margin-horizontal-#{$i - 1} {
-    margin-left: $margin !important;
-    margin-right: $margin !important;
+    margin-left: var(--margin-#{$i - 1});
+    margin-right: var(--margin-#{$i - 1});
   }
   .g--margin-vertical-#{$i - 1} {
-    margin-top: $margin !important;
-    margin-bottom: $margin !important;
+    margin-top: var(--margin-#{$i - 1});
+    margin-bottom: var(--margin-#{$i - 1});
   }
 }
 
@@ -36,18 +36,18 @@
 @for $i from 1 through list.length(utilidades.$margins) {
   $margin: list.nth(utilidades.$margins, $i);
   .g--margin-top-#{$i - 1} {
-    margin-top: $margin !important;
+    margin-top: var(--margin-#{$i - 1});
   }
 
   .g--margin-bottom-#{$i - 1} {
-    margin-bottom: $margin !important;
+    margin-bottom: var(--margin-#{$i - 1});
   }
 
   .g--margin-right-#{$i - 1} {
-    margin-right: $margin !important;
+    margin-right: var(--margin-#{$i - 1});
   }
 
   .g--margin-left-#{$i - 1} {
-    margin-left: $margin !important;
+    margin-left: var(--margin-#{$i - 1});
   }
 }

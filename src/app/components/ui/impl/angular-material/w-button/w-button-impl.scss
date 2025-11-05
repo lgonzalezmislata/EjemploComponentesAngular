@@ -1,20 +1,79 @@
 @use '@angular/material' as mat;
 
 .funcion {
+  @include mat.button-overrides((
+    filled-container-shape: 6px,
+    outlined-container-shape: 6px,
+    text-container-shape: 6px
+  ));
+
+
+
+
   &--normal {
-    @include mat.theme((
-      color: mat.$azure-palette,
+    @include mat.button-overrides((
+      filled-container-color: #0056b8,
+      filled-label-text-color: #ffffff,
+
+
+      outlined-label-text-color: #0056b8,
+      outlined-outline-color: #0056b8,
+      outlined-state-layer-color: #0056b8,
+
+      text-label-text-color: #0056b8,
+      text-state-layer-color: #B2CAFA
     ));
+    //--mat-sys-label-large-font: "Times New Roman", Georgia, serif;
+    //--mat-button-filled-label-text-font:"Times New Roman", Georgia, serif;
+    //--mat-button-outlined-label-text-font:"Times New Roman", Georgia, serif;
   }
   &--alternativa {
-    @include mat.theme((
-      color: mat.$orange-palette,
+    @include mat.button-overrides((
+      filled-container-color: #ed8936,
+      filled-label-text-color: #ffffff,
+
+      outlined-label-text-color: #ed8936,
+      outlined-outline-color: #ed8936,
+      outlined-state-layer-color: #ed8936,
+
+      text-label-text-color: #ed8936,
+      text-state-layer-color: #FADCB2
     ));
+    //--mat-sys-label-large-font: "Courier New", Courier, monospace;
   }
 
   &--peligrosa {
-    @include mat.theme((
-      color: mat.$red-palette,
+    @include mat.button-overrides((
+      filled-container-color: #c53030,
+      filled-label-text-color: #ffffff,
+
+      outlined-label-text-color: #c53030,
+      outlined-outline-color: #c53030,
+      outlined-state-layer-color: #c53030,
+
+      text-label-text-color: #c53030,
+      text-state-layer-color: #FABCB2
     ));
+    //--mat-sys-label-large-font: "Times New Roman", Georgia, serif;
+  }
+}
+
+
+
+.fuente {
+  &--serif {
+    --mat-button-filled-label-text-font: "Times New Roman", Georgia, serif;
+    --mat-button-outlined-label-text-font:var(--mat-button-filled-label-text-font);
+    --mat-button-text-label-text-font:var(--mat-button-filled-label-text-font);
+  }
+  &--sans-serif {
+    --mat-button-filled-label-text-font: Arial, Helvetica, sans-serif;
+    --mat-button-outlined-label-text-font:var(--mat-button-filled-label-text-font);
+    --mat-button-text-label-text-font:var(--mat-button-filled-label-text-font);
+  }
+  &--monospace {
+    --mat-button-filled-label-text-font: "Courier New", Courier, monospace;
+    --mat-button-outlined-label-text-font:var(--mat-button-filled-label-text-font);
+    --mat-button-text-label-text-font:var(--mat-button-filled-label-text-font);
   }
 }

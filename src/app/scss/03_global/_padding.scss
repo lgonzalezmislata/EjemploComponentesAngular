@@ -5,7 +5,7 @@
 :root {
   @for $i from 1 through list.length(utilidades.$paddings) {
     $padding: list.nth(utilidades.$paddings, $i);
-    --padding-#{$i}:#{$padding};
+    --padding-#{$i - 1}:#{$padding};
   }
 }
 
@@ -14,38 +14,36 @@
   $padding: list.nth(utilidades.$paddings, $i);
 
   .g--padding-#{$i - 1} {
-    margin: $padding !important;
+    padding: var(--padding-#{$i});
   }
 }
 
 @for $i from 1 through list.length(utilidades.$paddings) {
-  $padding: list.nth(utilidades.$paddings, $i);
   .g--padding-horizontal-#{$i - 1} {
-    margin-left: $padding !important;
-    margin-right: $padding !important;
+    padding-left: var(--padding-#{$i - 1});
+    padding-right: var(--padding-#{$i - 1});
   }
   .g--padding-vertical-#{$i - 1} {
-    margin-top: $padding !important;
-    margin-bottom: $padding !important;
+    padding-top: var(--padding-#{$i - 1});
+    padding-bottom: var(--padding-#{$i - 1});
   }
 }
 
 @for $i from 1 through list.length(utilidades.$paddings) {
-  $padding: list.nth(utilidades.$paddings, $i);
   .g--padding-top--#{$i - 1} {
-    margin-top: $padding !important;
+    padding-top: var(--padding-#{$i - 1});
   }
 
   .g--padding-bottom-#{$i - 1} {
-    margin-bottom: $padding !important;
+    padding-bottom: var(--padding-#{$i - 1});
   }
 
   .g--padding-right-#{$i - 1} {
-    margin-right: $padding !important;
+    padding-right: var(--padding-#{$i - 1});
   }
 
   .g--padding-left-#{$i - 1} {
-    margin-left: $padding !important;
+    padding-left: var(--padding-#{$i - 1});
   }
 
 }

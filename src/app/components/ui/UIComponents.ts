@@ -1,7 +1,7 @@
 import {Type} from '@angular/core';
 
 
-import UIComponentsImpl from "./impl/bootstrap/UIComponentsImpl";
+import UIComponentsImpl from "./impl/angular-material/UIComponentsImpl";
 
 class UIComponents {
   static getAll() : Type<any>[] {
